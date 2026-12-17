@@ -1,7 +1,9 @@
 <!-- About Section -->
 # About me
 👋 Hello, my name is Matteo Cenzato. I am currently a PhD student in Computer Engineering in Politecnico di Milano. <br> 
-My main current interest is Rust, but my research direction is moving towards a sustainable use of AI. In a world where everything is accelerating fast and full automation seems to be taking over, are we really sure that the role of the Software Engineer people spend the best years of their lives to study for is replaceable? I am not sure about this, and I am interested in exploring systems, methodologies that a SW Engineer can bring to fully exploit LLMs' power. In particular, I am interested in harness development for in Distributed Systems environments.
+My main current interest is Rust, but my research direction is moving towards a sustainable use of AI: in a world where everything is accelerating fast and full automation seems to be taking over, are we really sure that the role of the Software Engineer people spend the best years of their lives to study for is replaceable?
+<br>
+I am not sure about this, and I am interested in exploring systems, methodologies that a SW Engineer can bring to fully exploit LLMs' power. In particular, I am interested in harness development for in Distributed Systems environments.
 <br> <br>
  
 <p align="center">
